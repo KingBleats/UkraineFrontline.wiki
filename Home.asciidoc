@@ -1,4 +1,4 @@
-# 🇺🇦 Ukraine Frontline 128
+image::url[alt]# 🇺🇦 Ukraine Frontline 128
 ### Hardcore Dynamic PvPvE Warfare for Arma Reforger
 
 images/frontline-banner.jpg
